@@ -100,7 +100,7 @@ HeiGe-UI 不这么干。它把一个界面当成一段**有节奏的叙事**来�
 |:--:|:--|:--|
 | <a href="https://heigeai.github.io/HeiGe-UI/examples/forge-landing.html"><img src="assets/previews/forge-landing.webp" width="400" alt="forge-landing" /></a> | **凶悍 / 工业** | HeiGe-UI 自己的落地页 |
 | <a href="https://heigeai.github.io/HeiGe-UI/examples/editorial-journal.html"><img src="assets/previews/editorial-journal.webp" width="400" alt="editorial-journal" /></a> | **高定 / 杂志** | 独立文化季刊《潮间带》 |
-| <a href="https://heigeai.github.io/HeiGe-UI/examples/editorial-noir.html"><img src="assets/previews/editorial-noir.webp" width="400" alt="editorial-noir" /></a> | **高定 / 杂志（暗色）** | 黑哥AI 内容品牌落地页 |
+| <a href="https://heigeai.github.io/HeiGe-UI/examples/editorial-noir.html"><img src="assets/previews/editorial-noir.webp" width="400" alt="editorial-noir" /></a> | **高定 / 杂志（暗色）** | 问问黑哥内容品牌落地页 |
 | <a href="https://heigeai.github.io/HeiGe-UI/examples/neon-nightshift.html"><img src="assets/previews/neon-nightshift.webp" width="400" alt="neon-nightshift" /></a> | **赛博霓虹** | AI 编程夜班工具 |
 | <a href="https://heigeai.github.io/HeiGe-UI/examples/playful-boing.html"><img src="assets/previews/playful-boing.webp" width="400" alt="playful-boing" /></a> | **玩具** | 习惯养成 App |
 | <a href="https://heigeai.github.io/HeiGe-UI/examples/swiss-ledger.html"><img src="assets/previews/swiss-ledger.webp" width="400" alt="swiss-ledger" /></a> | **瑞士极简** | 现金流分析产品 |
@@ -250,7 +250,7 @@ HeiGe-UI/
 
 ### v1.2.0 (2026-07-04)
 - 🖤 高定/杂志方向补一套**暗色配方（玄墨 × 绛红衬线）**写进 `references/aesthetic-directions.md`：玄黑底 #141210 + 奶白字 #EDEAE3 + 绛红 #CE1432，衬线大标题 + 斜纹底纹 + 绛红大序号；讲清和亮色纸墨版、和方向 8 暗色科技（无衬线冷工程感）的分野
-- 🖼️ 新增样例 `editorial-noir`（黑哥AI 内容品牌落地页），签名时刻是占屏巨号衬线宣言「能跑了是起点，交得出去才是本事」，源自黑哥课程分享 deck 的视觉体系
+- 🖼️ 新增样例 `editorial-noir`（问问黑哥内容品牌落地页），签名时刻是占屏巨号衬线宣言「能跑了是起点，交得出去才是本事」，源自黑哥课程分享 deck 的视觉体系
 - 📐 守生产铁律：中文衬线系统兜底（Google Fonts 挂了退思源宋体/宋体不崩）、大标题零孤字、斜纹装饰纯 CSS 不碰 backdrop-filter、动画只动 transform/opacity 且尊重 reduced-motion
 - 📖 README / SKILL 同步：样例画廊 11 → 12
 
@@ -302,4 +302,4 @@ Made by Blake 黑哥
 
 ## 更多开源工具
 
-本项目属于黑哥 AI 的开源武器库。全部开源项目的清单、用途和协议,见 [heigeai.com/opensource](https://www.heigeai.com/opensource/)。
+本项目属于问问黑哥的开源武器库。全部开源项目的清单、用途和协议,见 [heigeai.com/opensource](https://www.heigeai.com/opensource/)。
