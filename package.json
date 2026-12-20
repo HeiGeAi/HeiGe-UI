@@ -2,7 +2,7 @@
   "name": "heige-ui",
   "version": "1.2.2",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "test": "node --test tests/examples.test.mjs"
   },

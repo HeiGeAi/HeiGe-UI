@@ -79,7 +79,9 @@ test('aesthetic directions reference keeps all eight numbered headings', () => {
 test('SKILL.md version stays in sync with package.json', () => {
   const skill = fs.readFileSync(path.join(ROOT, 'SKILL.md'), 'utf8');
   const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
-  const match = skill.match(/^version:\s*(\S+)/m);
+  const match = skill.match(/^  version:\s*(\S+)/m);
+  assert.match(skill, /^license: LicenseRef-MITNC-1\.0$/m);
+  assert.equal(pkg.license, 'SEE LICENSE IN LICENSE');
   assert.ok(match, 'SKILL.md must declare a version');
   assert.equal(match[1], pkg.version, 'SKILL.md version must equal package.json version');
 });
